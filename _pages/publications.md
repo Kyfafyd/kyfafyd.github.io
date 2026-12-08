@@ -10,8 +10,8 @@ author_profile: true
 <br/>
 See [Google Scholar Profile](https://scholar.google.com/citations?user=1kEufdwAAAAJ)
 
-<div class="impact-chart" data-src="/kyfafyd/profile/dashboard-site.svg" style="position: relative; max-width: 760px; margin: 0 0 2em;">
-  <img src="/kyfafyd/profile/dashboard-site.svg?v={{ site.time | date: '%s' }}" alt="Google Scholar citations over time" width="760" height="300" style="display: block; width: 100%; height: auto;">
+<div class="impact-chart" data-src="/kyfafyd/profile/dashboard-site.svg" style="position: relative; margin: 0 0 2em;">
+  <img src="/kyfafyd/profile/dashboard-site.svg?v={{ site.time | date: '%s' }}" alt="Google Scholar citations over time" width="980" height="384" style="display: block; width: 100%; height: auto;">
 </div>
 <script src="{{ '/assets/js/impact-chart.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 
