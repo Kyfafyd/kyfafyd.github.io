@@ -79,7 +79,7 @@ See [Google Scholar Profile](https://scholar.google.com/citations?user=1kEufdwAA
   **Zhao Wang**\*, Yeqian Zhang\*, Jiayi Gu\*, Yueyao Chen, Yonghao Long, Xiang Xia, Puhua Zhang, Chunchao Zhu, Zerui Wang, Qi Dou, Zheng Wang, Zizhen Zhang. <br/>
   *Computer Assisted Surgery* (**CAS, SCI Q2, IF: 3.0**), 2025. <br/>
 
-## Before 2025
+## 2024
 
 - Holistic-Motion2D: Scalable Whole-body Human Motion Generation in 2D Space. <br/>
   Yuan Wang\*, **Zhao Wang**\*, Junhao Gong\*, Di Huang, Tong He, Wanli Ouyang, Jile Jiao, Xuetao Feng, Qi Dou, Shixiang Tang, Dan Xu. <br/>
@@ -113,6 +113,8 @@ See [Google Scholar Profile](https://scholar.google.com/citations?user=1kEufdwAA
   **Zhao Wang**, Aoxue Li, Zhenguo Li, Qi Dou. <br/>
   *IEEE/CVF Winter Conference on Applications of Computer Vision* (**WACV**), 2024. <br/>
   [[paper]](https://arxiv.org/abs/2403.09432)
+
+## Before 2024
 
 - Open-Vocabulary Object Detection with Meta Prompt Representation and Instance Contrastive Optimization. <br/>
   **Zhao Wang**, Aoxue Li, Fengwei Zhou, Zhenguo Li, Qi Dou. <br/>
