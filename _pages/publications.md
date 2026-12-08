@@ -16,12 +16,27 @@ See [Google Scholar Profile](https://scholar.google.com/citations?user=1kEufdwAA
 <script src="{{ '/assets/js/impact-chart.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 
 
-- Timo: Taming Multimodal Diffusion Transformer for Human Motion Generation. <br/>
-  **Zhao Wang**, Jiangtao Hu, Jack Yu, Tao Yu. <br/>
+- InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving. <br/>
+  Jack Yu, Jiangtao Hu, Jamie, Leo Fung, **Zhao Wang**. <br/>
+  arXiv, 2026. <br/>
+  [[paper]](https://arxiv.org/abs/2611.38824)
+
+- ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment. <br/>
+  Jamie, Leo Fung, Jack Yu, **Zhao Wang**. <br/>
+  arXiv, 2026. <br/>
+  [[paper]](https://arxiv.org/abs/2611.38651)
+
+- GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding. <br/>
+  Leo Fung, Jamie, Jack Yu, **Zhao Wang**. <br/>
+  arXiv, 2026. <br/>
+  [[paper]](https://arxiv.org/abs/2611.38624)
+
+- RoKiFlow: What Rectified Flow Transformers Miss in Text-to-Motion. <br/>
+  **Zhao Wang**, Jiangtao Hu, Jack Yu, Jamie, Tao Yu. <br/>
   arXiv, 2026. <br/>
   [[paper]](https://arxiv.org/abs/2609.30761)
-  [[project]](https://kyfafyd.wang/projects/timo)
-  [[demo]](https://timo.kyfafyd.wang)
+  [[project]](https://rokiflow.pages.dev)
+  [[demo]](https://rokiflow.pages.dev)
 
 
 - AnyHumanV: Bootstrap Controllable Human Video Generation with Fine-to-Coarse Guidance. <br/>

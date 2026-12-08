@@ -16,9 +16,7 @@ In the past, I was very lucky to work at [Alibaba](https://www.alibaba.com), [Te
 **We are hiring!** Our team is looking for self-motivated **full-time researchers and engineers** (all levels) as well as **interns** to work on the topics above. If you are interested, please send your CV to [dylan@limxdynamics.com](mailto:dylan@limxdynamics.com) or apply via this [referral link](https://cwjgfm21di.jobs.feishu.cn/s/92cGdZ3Z6G0).
 
 ## News
-- **[09/2026]** We release a novel human motion generation model Timo, try the [demo](https://timo.kyfafyd.wang)!
+- **[11/2026]** We release three new papers on humanoid motion: [InterMo](https://arxiv.org/abs/2611.38824) for streaming interactive co-speech motion generation, [ExecHMR](https://arxiv.org/abs/2611.38651) for robot-executable human motion recovery, and [GC-Motion](https://arxiv.org/abs/2611.38624) for streaming text-to-motion.
+- **[09/2026]** We release a novel human motion generation model RoKiFlow, try the [demo](https://rokiflow.pages.dev)!
 - **[09/2026]** Serving as reviewer for ICLR 2027, AISTATS 2027.
 - **[07/2026]** Serving as reviewer for AAAI 2027.
-- **[12/2025]** I passed my PhD Oral Defense!
-- **[10/2025]** CustomVideo is accepted to IEEE Transactions on Multimedia (TMM).
-- **[09/2025]** Our paper receives the <font color='red'>Best Paper Award</font> and the Best Performance Award at MICCAI CARE 2025.
