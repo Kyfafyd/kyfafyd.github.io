@@ -16,6 +16,8 @@ See [Google Scholar Profile](https://scholar.google.com/citations?user=1kEufdwAA
 <script src="{{ '/assets/js/impact-chart.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 
 
+## 2026
+
 - InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving. <br/>
   Jack Yu, Jiangtao Hu, Jamie, Leo Fung, **Zhao Wang**. <br/>
   arXiv, 2026. <br/>
@@ -38,6 +40,8 @@ See [Google Scholar Profile](https://scholar.google.com/citations?user=1kEufdwAA
   [[project]](https://rokiflow.pages.dev)
   [[demo]](https://rokiflow.pages.dev)
 
+
+## 2025
 
 - AnyHumanV: Bootstrap Controllable Human Video Generation with Fine-to-Coarse Guidance. <br/>
   **Zhao Wang**\*, Hao Wen\*, Lingting Zhu, Chenming Shang, Yujiu Yang, Qi Dou. <br/>
@@ -74,6 +78,8 @@ See [Google Scholar Profile](https://scholar.google.com/citations?user=1kEufdwAA
 - HiEndo: Harnessing Large-Scale Data for Generating High-resolution Laparoscopy Videos under a Two-Stage Framework. <br/>
   **Zhao Wang**\*, Yeqian Zhang\*, Jiayi Gu\*, Yueyao Chen, Yonghao Long, Xiang Xia, Puhua Zhang, Chunchao Zhu, Zerui Wang, Qi Dou, Zheng Wang, Zizhen Zhang. <br/>
   *Computer Assisted Surgery* (**CAS, SCI Q2, IF: 3.0**), 2025. <br/>
+
+## Before 2025
 
 - Holistic-Motion2D: Scalable Whole-body Human Motion Generation in 2D Space. <br/>
   Yuan Wang\*, **Zhao Wang**\*, Junhao Gong\*, Di Huang, Tong He, Wanli Ouyang, Jile Jiao, Xuetao Feng, Qi Dou, Shixiang Tang, Dan Xu. <br/>
